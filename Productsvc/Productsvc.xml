@@ -1,0 +1,138 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Productsvc</name>
+    </assembly>
+    <members>
+        <member name="T:Productsvc.API.v1.ProductsController">
+            <summary>
+            ProductsController
+            </summary>
+        </member>
+        <member name="M:Productsvc.API.v1.ProductsController.#ctor(MediatR.IMediator,Microsoft.Extensions.Logging.ILogger{Productsvc.API.v1.ProductsController})">
+            <summary>
+            FavoritesController
+            </summary>
+            <param name="ProManager"></param>
+            <param name="logger"></param>
+        </member>
+        <member name="M:Productsvc.API.v1.ProductsController.GetAll(InaPlatform.BH.Data.UrlQueryParameters)">
+            <summary>
+            GetAll
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Productsvc.API.v1.ProductsController.GetByProductId(System.String,System.String)">
+            <summary>
+            GetAll
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Productsvc.API.v1.ProductsController.GetByText(System.String,InaPlatform.BH.Data.UrlQueryParameters)">
+            <summary>
+            GetAll
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Productsvc.API.v1.ProductsController.Add(Productsvc.Models.CreateProductRequest)">
+            <summary>
+            Add
+            </summary>
+            <param name="value"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Productsvc.API.v1.ProductsController.Update(Productsvc.Models.UpdateProductRequest)">
+            <summary>
+            Update
+            </summary>
+            <param name="value"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Productsvc.API.v1.ProductsController.Delete(System.String)">
+            <summary>
+            Delete
+            </summary>
+            <param name="skuid"></param>
+            <returns></returns>
+        </member>
+        <member name="T:Productsvc.Infrastructure.Configs.DomainMappingProfiles">
+            <summary>
+            DomainMappingProfiles
+            </summary>
+        </member>
+        <member name="M:Productsvc.Infrastructure.Configs.DomainMappingProfiles.#ctor">
+            <summary>
+            DomainMappingProfiles
+            </summary>
+        </member>
+        <member name="T:Productsvc.Infrastructure.ServicebusExtenstion">
+            <summary>
+            ServicebusExtenstion
+            </summary>
+        </member>
+        <member name="M:Productsvc.Infrastructure.ServicebusExtenstion.BindServicebus(Microsoft.AspNetCore.Builder.IApplicationBuilder,Microsoft.Extensions.Configuration.IConfiguration)">
+            <summary>
+            BindServicebus
+            </summary>
+            <param name="app"></param>
+            <param name="config"></param>
+        </member>
+        <member name="M:Productsvc.Infrastructure.ServicebusExtenstion.AddMessagingServices(Microsoft.Extensions.DependencyInjection.IServiceCollection,Microsoft.Extensions.Configuration.IConfiguration)">
+            <summary>
+            AddMessagingServices
+            </summary>
+            <param name="services"></param>
+            <param name="config"></param>
+            <returns></returns>
+        </member>
+        <member name="T:Productsvc.Models.Commands.CreateProductCommand">
+            <summary>
+            
+            </summary>
+            <param name="ProductRequest"></param>
+        </member>
+        <member name="M:Productsvc.Models.Commands.CreateProductCommand.#ctor(Productsvc.Models.CreateProductRequest)">
+            <summary>
+            
+            </summary>
+            <param name="ProductRequest"></param>
+        </member>
+        <member name="T:Productsvc.Models.Commands.UpdateProductCommand">
+            <summary>
+            
+            </summary>
+            <param name="ProductRequest"></param>
+        </member>
+        <member name="M:Productsvc.Models.Commands.UpdateProductCommand.#ctor(Productsvc.Models.UpdateProductRequest)">
+            <summary>
+            
+            </summary>
+            <param name="ProductRequest"></param>
+        </member>
+        <member name="T:Productsvc.Models.Commands.DeleteProductCommand">
+            <summary>
+            
+            </summary>
+            <param name="skuId"></param>
+        </member>
+        <member name="M:Productsvc.Models.Commands.DeleteProductCommand.#ctor(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="skuId"></param>
+        </member>
+        <member name="M:Productsvc.Service.Program.Main(System.String[])">
+            <summary>
+            Main
+            </summary>
+            <param name="args"></param>
+        </member>
+        <member name="M:Productsvc.Service.Program.CreateHostBuilder(System.String[])">
+            <summary>
+            CreateHostBuilder
+            </summary>
+            <param name="args"></param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

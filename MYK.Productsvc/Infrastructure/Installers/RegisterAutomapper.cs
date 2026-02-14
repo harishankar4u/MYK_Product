@@ -1,0 +1,15 @@
+﻿using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.DependencyInjection;
+namespace Productsvc.Infrastructure.Installers
+{
+    using Productsvc.Service;
+    using MYK.Core;
+
+    internal class RegisterAutomapper : IServiceRegistration
+    {
+        public void RegisterAppServices(IServiceCollection services, IConfiguration Configuration)
+        {
+            services.AddAutoMapper(typeof(Startup));
+        }
+    }
+}

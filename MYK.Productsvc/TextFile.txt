@@ -1,0 +1,28 @@
+﻿{
+  "ProductId": "product001",
+  "SKU": "sku001",
+  "Country": "blr",
+  "SellerId": "seller001",
+  "Title": "tiitle",
+  "Size": "m",
+  "Color": "black",
+  "Fabric": "fabb",
+  "Description": "dev",
+  "Category": 23,
+  "Fact": "fact",
+  "Gender": "M",
+  "Address": "address",
+  "ProductAttributes": [
+    {
+      "a_Key": "size",
+      "a_Value": "8"
+    }
+  ],
+  "Price": 1000,
+  "SellingPrice": 9990,
+  "Delivery": {
+    "cashOnDelivery": "NA",
+    "returnable": "NA",
+    "refundable": "NA"
+  }
+}

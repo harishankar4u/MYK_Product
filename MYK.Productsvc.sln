@@ -1,0 +1,43 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34525.116
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MYK.Productsvc", "MYK.Productsvc\MYK.Productsvc.csproj", "{8275028E-5B03-4077-A8F4-848431F024E5}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "InaPlatform.BH.ProductsvcTest", "InaPlatform.BH.ProductsvcTest\InaPlatform.BH.ProductsvcTest.csproj", "{96A57BE1-6DEF-491B-9DDE-6EBEB919902E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{6241FBC1-97D0-4A6F-A49E-9F5938CF245A}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+		azure-pipelines.yml = azure-pipelines.yml
+		dockerfile = dockerfile
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "kubernetes", "kubernetes", "{D9DFE787-B46D-457D-9FC2-75FD399B27E5}"
+	ProjectSection(SolutionItems) = preProject
+		kubernetes\deployment.yml = kubernetes\deployment.yml
+		kubernetes\service.yml = kubernetes\service.yml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8275028E-5B03-4077-A8F4-848431F024E5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8275028E-5B03-4077-A8F4-848431F024E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8275028E-5B03-4077-A8F4-848431F024E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8275028E-5B03-4077-A8F4-848431F024E5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{96A57BE1-6DEF-491B-9DDE-6EBEB919902E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{96A57BE1-6DEF-491B-9DDE-6EBEB919902E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{96A57BE1-6DEF-491B-9DDE-6EBEB919902E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{96A57BE1-6DEF-491B-9DDE-6EBEB919902E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E8FDF6AF-046A-4F3E-9A4D-97C10A249655}
+	EndGlobalSection
+EndGlobal

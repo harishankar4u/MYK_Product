@@ -1,0 +1,19 @@
+apiVersion : apps/v1
+kind: Deployment
+metadata:
+  name: productsvc 
+spec:
+  replicas: #{replicanos}#
+  selector:
+    matchLabels:
+      app: productsvc
+  template:
+    metadata:
+      labels:
+        app: productsvc 
+    spec:
+      containers:
+        - name: productsvc
+          image: bhacr.azurecr.io/productsvc
+          ports:
+          - containerPort: 80
